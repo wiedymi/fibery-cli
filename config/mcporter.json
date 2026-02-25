@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "fibery": {
+      "baseUrl": "https://mcp.fibery.io/mcp"
+    }
+  }
+}
